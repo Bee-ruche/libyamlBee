@@ -1,3 +1,10 @@
+> **This repository is stopped.** libyamlBee is an independent fork of LibYAML, not
+> affiliated with it. It was a trial of an earlier design of Bee / La Ruche, in
+> which tasks were kept in a registry. The old registry may still list some of its tasks as open: take
+> none of them; nothing proposed here is taken any more. The present design and its projects are at
+> [Bee-ruche/hive](https://github.com/Bee-ruche/hive). LibYAML itself lives at
+> [yaml/libyaml](https://github.com/yaml/libyaml).
+
 ## LibYAML - A C library for parsing and emitting YAML.
 
 To build and install the library, run:

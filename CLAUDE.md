@@ -1,3 +1,5 @@
+> **This repository is stopped: take no task here and submit nothing, here or to the registry named below.** It was a trial of an earlier design of Bee / La Ruche, in which the rules and the tasks were kept in a registry. It offers no task now, and nothing proposed here is taken any more. The present design and its projects are at [Bee-ruche/hive](https://github.com/Bee-ruche/hive). LibYAML itself lives at [yaml/libyaml](https://github.com/yaml/libyaml). What follows describes the project as it was left: it deals no task and invites no contribution.
+
 # Instructions for Claude
 
 This repository is libyamlBee, an independent fork of libyaml run by the Bee project. Read [AGENTS.md](AGENTS.md), then the registry's guide: https://github.com/Bee-ruche/registre/blob/main/AGENTS.md.
